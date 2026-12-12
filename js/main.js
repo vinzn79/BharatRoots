@@ -1,6 +1,10 @@
 /* Indian Heritage Learning Hub: interactive features. Plain JavaScript, no libraries. */
 (function () {
   "use strict";
+  /* The sacred texts moved from Start Learning to their own page: forward old links */
+  if (/get-started\.html$/.test(location.pathname) && /^#(texts-path|step-[a-z]+|manusmriti)$/.test(location.hash)) {
+    location.replace("sacred-texts.html" + location.hash); return;
+  }
   var T = window.I18N || {};
   var t = function (k, d) { return T[k] != null ? T[k] : d; };
   /* Path to the site root, so pictures load from language folders (/hi/, /ta/ ...) too */
