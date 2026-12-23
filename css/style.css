@@ -679,3 +679,6 @@ html:not([lang="en"]) .brand-title small, html:not([lang="en"]) .eyebrow, html:n
 .indiamap .st-badges text { fill: #fff; font-size: 7px; stroke: none; }
 @media (max-width: 520px) { .indiamap text { font-size: 11px; } .indiamap .callout text { font-size: 9px; } }
 @media (prefers-reduced-motion: reduce) { .indiamap .st path { transition: none; } }
+
+/* Keep jump targets clear of the sticky top bar on small screens */
+@media (max-width: 860px) { main [id] { scroll-margin-top: calc(76px + env(safe-area-inset-top)); } }
